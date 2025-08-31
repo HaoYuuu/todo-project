@@ -1,0 +1,13 @@
+# Node.js
+node_modules/
+dist/
+.env
+npm-debug.log
+
+# Database
+*.db
+.db-data/
+
+# OS
+.DS_Store
+Thumbs.db

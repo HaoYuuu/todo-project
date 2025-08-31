@@ -2,7 +2,8 @@
 
 這是一個簡單的 Todo List 專案，包含 **前端 (Next.js)**、**後端 (NestJS + TypeScript)** 以及 **資料庫 (PostgreSQL)**。
 
-你可以用 **Docker** 一次啟動整個專案，完全不用安裝 Node.js 或資料庫。
+- **GitHub 專案連結**: https://github.com/HaoYuuu/todo-project
+- 可以用 **Docker** 一次啟動整個專案，完全不用安裝 Node.js 或資料庫。
 
 ---
 
@@ -24,7 +25,7 @@ project-root/
 ### 1. 下載專案原始碼
 
 ```bash
-git clone https://github.com/你的帳號/todo-project.git
+git clone https://github.com/HaoYuuu/todo-project.git
 cd todo-project
 
 ```
@@ -65,9 +66,9 @@ docker-compose down
 ## **分享方式**
 
 - **Docker Hub**: 已經將前端與後端映像上傳
-    - `yourusername/todo-backend:latest`
-    - `yourusername/todo-frontend:latest`
-- **GitHub**: 分享原始碼、docker-compose.yml 與 README
+    - `haoyuuuu/todo-backend:latest`
+    - `haoyuuuu/todo-frontend:latest`
+- **GitHub**: [HaoYuuu/todo-project](https://github.com/HaoYuuu/todo-project)
 
 只要拿到專案原始碼與 docker-compose.yml，就可以完整啟動。
 

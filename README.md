@@ -1,4 +1,4 @@
-# **Todo Project**
+# **Todo List**
 
 這是一個簡單的 Todo List 專案，包含 **前端 (Next.js)**、**後端 (NestJS + TypeScript)** 以及 **資料庫 (PostgreSQL)**。
 
